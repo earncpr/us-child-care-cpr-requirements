@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "CPR Training Rules for Child Care Center Staff in 50 States and DC"
+abstract: "Who must hold CPR and first aid training in licensed child care centers in every U.S. state and the District of Columbia: how many trained staff must be on site, how fast new hires must be trained, and whether hands-on skills practice is required, with the official rule citation and source link for every row. Checked November 27, 2026."
+authors:
+  - name: "EarnCPR"
+    website: "https://earncpr.com"
+    email: "press@earncpr.com"
+version: "2026-11-27"
+date-released: "2026-11-27"
+license: CC-BY-4.0
+url: "https://earncpr.com/cpr-certification-requirements-by-state/#childcare-data"
+repository: "https://github.com/earncpr/us-child-care-cpr-requirements"
+keywords:
+  - CPR
+  - first aid
+  - child care
+  - child care licensing
+  - early childhood education
+  - United States
+  - open data
