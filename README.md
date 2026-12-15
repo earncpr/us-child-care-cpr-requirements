@@ -2,8 +2,7 @@
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25232695-blue)](https://doi.org/10.5281/zenodo.25232695)
 
-Who must hold CPR and first aid training in licensed child care centers in every U.S. state and the District of Columbia: how many trained staff must be on site, how fast new hires must be trained, and whether the course must include hands-on skills practice. Every row links to the official rule.
-
+Who must hold CPR and first aid training in licensed child care centers in every U.S. state and the District of Columbia: how many trained staff must be on site, how fast new hires must be trained, and whether the course must include hands-on skills practice. Every row links to the text of the rule: on the official state site or, for some rows, in a public legal library such as Cornell LII.
 | | |
 |---|---|
 | Rows | 51 (50 states + DC) |
