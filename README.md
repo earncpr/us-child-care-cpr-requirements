@@ -1,5 +1,7 @@
 # CPR Training Rules for Child Care Center Staff in 50 States and DC
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25232695.svg)](https://doi.org/10.5281/zenodo.25232695)
+
 Who must hold CPR and first aid training in licensed child care centers in every U.S. state and the District of Columbia: how many trained staff must be on site, how fast new hires must be trained, and whether the course must include hands-on skills practice. Every row links to the official rule.
 
 | | |
@@ -8,6 +10,7 @@ Who must hold CPR and first aid training in licensed child care centers in every
 | Checked | November 27, 2026 |
 | Next review | January 2027 |
 | License | [CC BY 4.0](LICENSE): free to reuse with credit to EarnCPR and a link to the source page |
+| DOI | [10.5281/zenodo.25232695](https://doi.org/10.5281/zenodo.25232695) (all versions, archived on Zenodo) |
 | Interactive version with charts | [earncpr.com/cpr-certification-requirements-by-state](https://earncpr.com/cpr-certification-requirements-by-state/#childcare-data) |
 
 ## Key numbers
@@ -56,7 +59,9 @@ We read the CPR and first aid training rules for staff of licensed child care ce
 
 ## How to cite
 
-EarnCPR (2026). *CPR Training Rules for Child Care Center Staff in 50 States and DC*. Checked November 27, 2026. https://earncpr.com/cpr-certification-requirements-by-state/#childcare-data
+EarnCPR (2026). *CPR Training Rules for Child Care Center Staff in 50 States and DC*. Checked November 27, 2026. https://earncpr.com/cpr-certification-requirements-by-state/#childcare-data. DOI: [10.5281/zenodo.25232695](https://doi.org/10.5281/zenodo.25232695)
+
+The license asks for credit to EarnCPR and a link to the source page, so please keep the earncpr.com link in your citation.
 
 ## Contact
 

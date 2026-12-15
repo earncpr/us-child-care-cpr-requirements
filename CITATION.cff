@@ -10,6 +10,10 @@ authors:
 version: "2026-11-27"
 date-released: "2026-11-27"
 license: CC-BY-4.0
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25232695"
+    description: "Zenodo archive, all versions"
 url: "https://earncpr.com/cpr-certification-requirements-by-state/#childcare-data"
 repository: "https://github.com/earncpr/us-child-care-cpr-requirements"
 keywords:
